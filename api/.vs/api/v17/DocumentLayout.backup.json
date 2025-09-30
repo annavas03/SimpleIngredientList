@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4FAD110-5CCF-44F1-A8FA-648BC2ACFD68}|api\\api.csproj|c:\\users\\admin\\onedrive - itstep\\\u0440\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\itstep\\asp.net core web api\\ingredientslist\\api\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4FAD110-5CCF-44F1-A8FA-648BC2ACFD68}|api\\api.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4FAD110-5CCF-44F1-A8FA-648BC2ACFD68}|api\\api.csproj|c:\\users\\admin\\onedrive - itstep\\\u0440\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\itstep\\asp.net core web api\\ingredientslist\\api\\api\\controllers\\ingredientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4FAD110-5CCF-44F1-A8FA-648BC2ACFD68}|api\\api.csproj|solutionrelative:api\\controllers\\ingredientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4FAD110-5CCF-44F1-A8FA-648BC2ACFD68}|api\\api.csproj|c:\\users\\admin\\onedrive - itstep\\\u0440\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\itstep\\asp.net core web api\\ingredientslist\\api\\api\\models\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4FAD110-5CCF-44F1-A8FA-648BC2ACFD68}|api\\api.csproj|solutionrelative:api\\models\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IngredientsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\api\\Controllers\\IngredientsController.cs",
+              "RelativeDocumentMoniker": "api\\Controllers\\IngredientsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\api\\Controllers\\IngredientsController.cs",
+              "RelativeToolTip": "api\\Controllers\\IngredientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:35:43.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ingredient.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\api\\Models\\Ingredient.cs",
+              "RelativeDocumentMoniker": "api\\Models\\Ingredient.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\api\\Models\\Ingredient.cs",
+              "RelativeToolTip": "api\\Models\\Ingredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:33:05.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\api\\Program.cs",
+              "RelativeDocumentMoniker": "api\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive - ITSTEP\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\ItStep\\ASP.NET Core Web API\\IngredientsList\\api\\api\\Program.cs",
+              "RelativeToolTip": "api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:31:31.517Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
